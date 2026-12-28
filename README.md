@@ -27,14 +27,14 @@ I'm currently seeking an **8–10 week internship starting in late June 2027** i
 
 ### Selected academic projects
 
-**Statistical Analysis of Educational Performance**  
-Investigating the relationship between digital device usage and academic performance using OECD PISA 2022 data.
+**[Digital Device Use and Academic Performance — OECD PISA 2022](https://github.com/louis-marque/pisa-2022-statistical-analysis)**  
+Group statistical analysis in R investigating the relationship between digital device use and educational performance, using exploratory analysis, multiple correspondence analysis and K-means clustering.
+
+**[Object-Oriented Sports Data Application](https://github.com/louis-marque/multisport-data-analysis)**  
+Group Python project developing a configurable application for exploring sports results and rankings across different datasets using object-oriented programming.
 
 **[Probabilistic Modelling of Football Outcomes](https://github.com/louis-marque/football-probabilistic-modelling)**  
-I fitted a Poisson model in R to all 380 matches of the 2023/24 Premier League season. Using maximum likelihood, I estimated team strengths and home advantage, then compared model probabilities with bookmaker odds for three final-day matches.
-
-**Multi-Sport Data Application**  
-Developing an object-oriented Python application to explore sports results and rankings.
+CPGE research project in R: fitted a Poisson model to 380 Premier League matches, estimated team strengths and home advantage using maximum likelihood, and compared predicted probabilities with bookmaker odds for three final-day matches.
 
 ### Connect with me
 
