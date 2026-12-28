@@ -30,8 +30,8 @@ I'm currently seeking an **8–10 week internship starting in late June 2027** i
 **Statistical Analysis of Educational Performance**  
 Investigating the relationship between digital device usage and academic performance using OECD PISA 2022 data.
 
-**Probabilistic Modelling of Football Outcomes**  
-Estimating team strengths and home advantage using Poisson models and maximum likelihood estimation.
+**[Probabilistic Modelling of Football Outcomes](https://github.com/louis-marque/football-probabilistic-modelling)**  
+I fitted a Poisson model in R to all 380 matches of the 2023/24 Premier League season. Using maximum likelihood, I estimated team strengths and home advantage, then compared model probabilities with bookmaker odds for three final-day matches.
 
 **Multi-Sport Data Application**  
 Developing an object-oriented Python application to explore sports results and rankings.
