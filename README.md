@@ -3,7 +3,9 @@
 **Statistics & Data Science Engineering Student at ENSAI**  
 Rennes, France · [LinkedIn](https://www.linkedin.com/in/louis-marqu%C3%A9-9359b0376/)
 
-I'm a second-year engineering student at ENSAI in France, following the **ATPA Research Track**. After studying mathematics and physics in the French preparatory classes (CPGE MP), I became interested in how probability theory helps us understand statistical learning algorithms.
+I'm a second-year engineering student on ENSAI’s **ATPA research track**. I’m interested in how machine learning models generalise and how we can use them to explore scientific questions. My background in mathematics and physics (CPGE MP) shapes the way I approach both.
+
+In [Galaxy10](https://github.com/louis-marque/galaxy-morphology-pytorch), I started with a simple observation. Rotating a photograph doesn’t change a galaxy’s shape. If a neural network changes its prediction, can that help us spot a mistake?
 
 During my **research internship at CREST**, I studied Markov chains and random walks. One question guided my work on recurrence and transience. When is a walk certain to return to its starting point? I explored how the answer depends on the dimension of the space and how Fourier analysis can be used to establish it.
 
@@ -11,9 +13,10 @@ I'm seeking an **8–10 week internship in machine learning or AI research** sta
 
 ## Research Interests
 
+- Statistical learning, generalisation and uncertainty
+- Machine learning for scientific discovery, especially in physics
+- Computer vision, symmetry and robustness
 - Probability theory and stochastic processes
-- Statistical learning theory and the mathematical foundations of machine learning
-- Computer vision and applications of deep learning to scientific data
 
 ## Technical Skills
 
@@ -31,7 +34,9 @@ I'm seeking an **8–10 week internship in machine learning or AI research** sta
 
 ### [Galaxy10 · Galaxy morphology with PyTorch](https://github.com/louis-marque/galaxy-morphology-pytorch)
 
-How sensitive is a classifier to the orientation of a galaxy? I trained a convolutional neural network and compared it with a fine-tuned ResNet-18. Averaging the CNN’s predictions over eight orientations improved validation accuracy from 76.9% to 79.6%. The resulting classifier correctly identified **183 of 225 test galaxies (81.3%)**.
+I trained a CNN and fine-tuned ResNet-18 to classify galaxy images. On 225 validation images, the CNN’s error rate after averaging predictions was **38.7% when views disagreed**, compared with **13.5% when they agreed**. I’m exploring whether this pattern holds on a larger sample.
+
+[Read the research note](https://github.com/louis-marque/galaxy-morphology-pytorch/blob/main/Galaxy10_Orientation.pdf)
 
 [Explore the network in 3D](https://galaxy10-studio-lm.gratefulconch128.chatgpt.site) · [Read the analysis](https://github.com/louis-marque/galaxy-morphology-pytorch/blob/main/analysis.ipynb) · [View the PyTorch model](https://github.com/louis-marque/galaxy-morphology-pytorch/blob/main/model.py)
 
