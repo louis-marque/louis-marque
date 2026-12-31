@@ -3,18 +3,22 @@
 **Statistics & Data Science Engineering Student at ENSAI**  
 Rennes, France · [LinkedIn](https://www.linkedin.com/in/louis-marqu%C3%A9-9359b0376/)
 
-I'm a second-year engineering student on ENSAI’s **ATPA research track**. I’m interested in how machine learning models generalise and how we can use them to explore scientific questions. My background in mathematics and physics (CPGE MP) shapes the way I approach both.
+## About me
 
-In [Galaxy10](https://github.com/louis-marque/galaxy-morphology-pytorch), I started with a simple observation. Rotating a photograph doesn’t change a galaxy’s shape. If a neural network changes its prediction, can that help us spot a mistake?
+I'm a second-year engineering student at ENSAI, France, studying Statistics and Data Science and following the **ATPA research track**.
 
-During my **research internship at CREST**, I studied Markov chains and random walks. One question guided my work on recurrence and transience. When is a walk certain to return to its starting point? I explored how the answer depends on the dimension of the space and how Fourier analysis can be used to establish it.
+Throughout my studies, I've developed a growing interest in machine learning, both in understanding its mathematical foundations and exploring its practical applications. I'm particularly curious about how these methods can contribute to scientific research and help us better understand complex phenomena.
 
-I'm seeking an **8–10 week internship in machine learning or AI research** starting in late June 2027. I'm open to opportunities worldwide.
+During my first **research internship at CREST**, I had the opportunity to study Markov chains and random walks through probability theory and Fourier analysis.
+
+Eager to explore deep learning beyond my coursework, I recently started a [personal project using PyTorch to classify galaxy images](https://github.com/louis-marque/galaxy-morphology-pytorch). It was an opportunity to familiarise myself with neural networks, experiment with different approaches and further explore my interest in this field.
+
+I'm currently looking for an **8–10 week internship starting in late June 2027**, where I could deepen my understanding of machine learning, develop new skills and contribute to meaningful projects.
 
 ## Research Interests
 
 - Statistical learning, generalisation and uncertainty
-- Machine learning for scientific discovery, especially in physics
+- Machine learning for scientific discovery
 - Computer vision, symmetry and robustness
 - Probability theory and stochastic processes
 
